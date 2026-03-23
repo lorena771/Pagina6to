@@ -1,0 +1,95 @@
+body{
+background:url("../imagenes/JH.jpg") ;
+background-repeat: no-repeat;
+background-position: center;
+background-attachment: fixed;
+
+
+
+}
+
+
+div{
+
+    width: 75%;
+    background:#90d1f0 ;
+    margin: 25px;
+    padding: 15px;
+    border: dotted;
+
+
+}
+
+
+
+h1{
+
+color: #59021B;
+font-size: 45px; 
+text-align: center;
+font-family: Arial;
+
+
+}
+
+h2{
+
+color:rgb(162, 0, 255);
+font-size: 35px; 
+text-align: left;
+font-family: Arial;
+}
+
+
+h3{
+
+color:rgb(0, 102, 255);
+font-size: 25px; 
+text-align: left;
+font-family: Arial;
+
+
+}
+
+P{
+color:rgb(12, 12, 12);
+text-align: 18px;
+font-size: justify;
+font-family: "Arial";
+
+}
+
+
+
+img{
+ width: 350px;
+ height: 250px;
+ margin: 40px;
+ align-itens: center;
+border-radius: 50px;
+border: 5px dotted #7f8ae9;
+box-shadow: 8px 8px 8px #7ff3ed;
+
+}
+
+a{
+font-size: 30px;
+text-decoration: none;
+margin: 20px;
+background: #1d33b1;
+padding: 15px;
+display: inline-block;
+color: #6ccedf;
+}
+
+a:hover{
+box-shadow: 5px 5px 5px #01658d;
+background: #86c3f5;
+color: rgb(60, 155, 172);
+}
+
+a:active{
+box-shadow: none;
+background: #B80437;
+color: #000;
+}
